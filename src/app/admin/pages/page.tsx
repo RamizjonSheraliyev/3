@@ -1,5 +1,5 @@
-import { PlaceholderPage } from "@/components/common/placeholder-page";
+import { AdminAllPagesPage } from "@/components/features/pages/admin-all-pages-page";
 
 export default function PagesAdminPage() {
-  return <PlaceholderPage title="Pages" />;
+  return <AdminAllPagesPage />;
 }

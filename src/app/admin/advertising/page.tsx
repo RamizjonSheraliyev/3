@@ -1,0 +1,2 @@
+import { AdminAdvertisingOverviewPage } from "@/components/features/advertising/admin-advertising-overview-page";
+export default function AdvertisingRoute() { return <AdminAdvertisingOverviewPage />; }

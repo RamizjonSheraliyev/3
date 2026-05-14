@@ -1,0 +1,2 @@
+import { AdminAdvertisingReportsPage } from "@/components/features/advertising/admin-advertising-reports-page";
+export default function AdvertisingReportsRoute() { return <AdminAdvertisingReportsPage />; }

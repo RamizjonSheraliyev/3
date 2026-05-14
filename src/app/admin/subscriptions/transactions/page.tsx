@@ -1,0 +1,2 @@
+import { AdminSubscriptionTransactionsPage } from "@/components/features/subscriptions/admin-subscription-transactions-page";
+export default function SubscriptionTransactionsRoute() { return <AdminSubscriptionTransactionsPage />; }

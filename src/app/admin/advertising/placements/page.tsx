@@ -1,0 +1,2 @@
+import { AdminAdvertisingPlacementsPage } from "@/components/features/advertising/admin-advertising-placements-page";
+export default function AdvertisingPlacementsRoute() { return <AdminAdvertisingPlacementsPage />; }

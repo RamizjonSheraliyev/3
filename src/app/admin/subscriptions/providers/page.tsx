@@ -1,0 +1,2 @@
+import { AdminSubscriptionProvidersPage } from "@/components/features/subscriptions/admin-subscription-providers-page";
+export default function SubscriptionProvidersRoute() { return <AdminSubscriptionProvidersPage />; }

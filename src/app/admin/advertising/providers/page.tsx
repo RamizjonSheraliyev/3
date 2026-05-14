@@ -1,0 +1,2 @@
+import { AdminAdvertisingProvidersPage } from "@/components/features/advertising/admin-advertising-providers-page";
+export default function AdvertisingProvidersRoute() { return <AdminAdvertisingProvidersPage />; }

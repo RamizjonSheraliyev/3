@@ -1,5 +1,5 @@
-import { PlaceholderPage } from "@/components/common/placeholder-page";
+import { AdminAllBlogPostsPage } from "@/components/features/blog/admin-all-blog-posts-page";
 
 export default function BlogAdminPage() {
-  return <PlaceholderPage title="Blog" />;
+  return <AdminAllBlogPostsPage />;
 }

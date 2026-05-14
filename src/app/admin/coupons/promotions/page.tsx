@@ -1,5 +1,5 @@
-import { AdminPromotionsPage } from "@/components/features/coupons/admin-promotions-page";
+import { AdminCreatePromotionPage } from "@/components/features/coupons/admin-create-promotion-page";
 
-export default function PromotionsPage() {
-  return <AdminPromotionsPage />;
+export default function PromotionsRoute() {
+  return <AdminCreatePromotionPage />;
 }
